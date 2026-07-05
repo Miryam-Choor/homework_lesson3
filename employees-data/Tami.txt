@@ -1,0 +1,3 @@
+id: 6
+name: Tami
+salary: 10000
