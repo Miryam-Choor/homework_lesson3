@@ -8,3 +8,4 @@ class Employee{
         this.salary=salary;
     }
 }
+module.exports=Employee;
